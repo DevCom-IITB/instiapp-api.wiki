@@ -2,8 +2,8 @@ Client stores user uuid
 
 The client only needs to know the endpoint to get the user profile, and the rest of the API can be navigated with the returned hyperlinks (see [HATEOAS](https://spring.io/understanding/HATEOAS) if you're unfamiliar with this).
 
-### Call flow:
-* Client start --> request user profile (detailed) --> request each body followed (from nested links) --> construct news feed
+### Call Flow:
+* Client start --> request user profile (detailed) --> request each body followed (from nested links) --> construct a local database of events recursively, since events returned **will** have duplication --> construct news feed etc.
 * User clicks on event --> get event (detailed) --> display interested users etc. (if necessary) along with other information contained in the response ?--> user clicks on a user --> request user (detailed)
 
 ### TODO:
