@@ -1,6 +1,6 @@
 Client stores user uuid
 
-The client only needs to know the endpoint to get the user profile, and the rest of the API can be navigated with the returned hyperlinks (see [HATEOAS](https://spring.io/understanding/HATEOAS) if you're unfamiliar with this).
+The client only needs to know the endpoint to get the user profile, and the rest of the API can be navigated with the returned hyperlinks (see [HATEOAS](https://spring.io/understanding/HATEOAS) if you're unfamiliar with this). As far as possible, the only argument required to open a view should either be a data object or a URL.
 
 ### Call Flow:
 * Client start --> request user profile (detailed) --> request each body followed (from nested links) --> construct a local database of events recursively, since events returned **will** have duplication --> construct news feed etc.
