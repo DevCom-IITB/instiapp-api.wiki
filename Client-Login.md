@@ -5,7 +5,7 @@ Replace constants and make a call to
 
 This will redirect to `VALID_REDIRECT_URI?code=AUTH_CODE&...`
 
-Once you have the auth code, make a call to `/api/login?code=AUTH_CODE`
+Once you have the auth code, make a call to `/api/login?code=AUTH_CODE?redir=VALID_REDIRECT_URI`
 
 This will return something like
 ```
