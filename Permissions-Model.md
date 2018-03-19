@@ -1,5 +1,3 @@
-# Permissions Model
-
 ## Introduction
 Permissions are implemented using roles. Each role is granted certain permissions and multiple users may satisfy a role, and a user may satisfy multiple roles.
 
