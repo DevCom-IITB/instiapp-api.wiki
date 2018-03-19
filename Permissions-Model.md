@@ -24,4 +24,4 @@ There are two types of roles:
     5. `Role` - (TODO) Create, modify and remove Institute Roles. Updating includes assigning institute roles to users.
     6. `RoleB` - Create, modify and remove roles for all bodies. This is necessary since the user will have no permissions over a newly created body. To create roles in the body, this permission is required.
 
-Roles of a user are returned in the user's profile. To assign rules to users, update the role to include the user's ids. This would require the appropriate `Role` permission.
+A user may satisfy multiple institute and body roles simultaneously. Roles of a user are returned in the user's profile. To assign rules to users, update the role to include the user's ids. This would require the appropriate `Role` permission.
