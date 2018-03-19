@@ -3,7 +3,7 @@
 ## Introduction
 Permissions are implemented using roles. Each role is granted certain permissions and multiple users may satisfy a role, and a user may satisfy multiple roles.
 
-For example, the role `WnCC Convener` may be satisfied by five people, and the role would be granted permission to create events for WnCC.
+For example, the role `WnCC Convener` may be satisfied by five people, and the role would be granted permission to create events for the body `WnCC`.
 
 ## Role
 There are two types of roles:
@@ -14,7 +14,7 @@ There are two types of roles:
     4. `UpdB` - Update the body's details.
     5. `Role` - Create, update and delete roles for the body. Updating includes assigning roles to users.
     
-    If the bodies associated with an event is being edited, the user must have the appropriate permissions to delete events for the bodies dissociating and add-event and update permissions for the new bodies to be associated.
+    This role is explicitly bound to a body. If the bodies associated with an event is being edited, the user must have the appropriate permissions to delete events for the bodies dissociating and add-event and update permissions for the new bodies to be associated.
 
 2. Institute Role - An institute wide role that grants major permissions to the user. There are:
     1. `AddB` - Create a new body.
