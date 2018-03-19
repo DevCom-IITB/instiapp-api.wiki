@@ -5,7 +5,7 @@ For example, the role `WnCC Convener` may be satisfied by five people, and the r
 
 ## Role
 There are two types of roles:
-1. Body Role - A role that directly grants permissions to a body. These include:
+1. **Body Role** - A role that directly grants permissions to a body. These include:
     1. `AddE` - Add an event for the body.
     2. `UpdE` - Update an event for the body. This permission is required to associate an existing event with the body.
     3. `DelE` - Delete an event which is associated with the body.
@@ -14,7 +14,7 @@ There are two types of roles:
     
     This role is explicitly bound to a body. If the bodies associated with an event is being edited, the user must have the appropriate permissions to delete events for the bodies dissociating and add-event and update permissions for the new bodies to be associated.
 
-2. Institute Role - An institute wide role that grants major permissions to the user. There are:
+2. **Institute Role** - An institute wide role that grants major permissions to the user. There are:
     1. `AddB` - Create a new body.
     2. `DelB` - Destroy a body.
     3. `BodyChild` - (WIP) Create, modify and remove `BodyChildRelation`s.
