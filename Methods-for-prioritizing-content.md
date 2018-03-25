@@ -1,3 +1,5 @@
+> **WARNING: THIS DOCUMENT IS DEPRECATED**.
+
 Below is a suggested method to prioritize content properly on client size. If you have an alternative method, add it below and open an issue if it requires API spec changes.
 
 ## Method 1
