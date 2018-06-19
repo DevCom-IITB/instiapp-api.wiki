@@ -1,1 +1,1 @@
-IITBapp is not endorsed or supported, in any way, by the Indian Institute of Technology, Bombay.
+InstiApp is not endorsed or supported, in any way, by the Indian Institute of Technology, Bombay.
