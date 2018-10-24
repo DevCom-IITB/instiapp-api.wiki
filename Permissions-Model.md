@@ -12,7 +12,7 @@ There are two types of roles:
     4. `UpdB` - Update the body's details.
     5. `Role` - Create, update and delete roles for the body. Updating includes assigning roles to users.
     
-    This role is explicitly bound to a body. If the bodies associated with an event is being edited, the user must have the appropriate permissions to delete events for the bodies dissociating and add-event ~~and update~~ permissions for the new bodies to be associated. Updating an event (including adding new bodies) requires the `UpdE` permission on *at least one* of the associated bodies. In the future, roles may be inheritable, wherein all child bodies are also satisfied by the role.
+    This role is explicitly bound to a body. If the bodies associated with an event is being edited, the user must have the appropriate permissions to delete events for the bodies dissociating and add-event ~~and update~~ permissions for the new bodies to be associated. Updating an event (including adding new bodies) requires the `UpdE` permission on *at least one* of the associated bodies.
 
 2. **Institute Role** - An institute wide role that grants major permissions to the user. There are:
     1. `AddB` - Create a new body.
@@ -22,4 +22,10 @@ There are two types of roles:
     5. `Role` - (TODO) Create, modify and remove Institute Roles. Updating includes assigning institute roles to users.
     6. `RoleB` - Create, modify and remove roles for all bodies. This is necessary since the user will have no permissions over a newly created body. To create roles in the body, this permission is required.
 
+**Note:** Institute Roles are extra functionality not yet in active use at [insti.app](https://insti.app)
+
 A user may satisfy multiple institute and body roles simultaneously. Roles of a user are returned in the user's profile. To assign rules to users, update the role to include the user's ids. This would require the appropriate `Role` permission.
+
+## Inheritance
+
+Roles may be inherited to child bodies, by setting the `inheritable` flag on the role to true. This gives the user the permissions granted on the body by the role to all children of the body as well. For example, if `Tech@IITB` has the child body `WnCC`, and the role `GSTA` on `Tech@IITB` is marked inheritable, then all permissions granted to the role would be applicable on `WnCC` as well. If the body `InstiApp` is a child of `WnCC`, then the permissions would further be applicable on this body as well. If the role is not marked inheritable, it would be applicable only on the body it is for, i.e. `Tech@IITB`.
