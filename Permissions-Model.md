@@ -1,4 +1,3 @@
-## Introduction
 Permissions are implemented using roles. Each role is granted certain permissions and multiple users may satisfy a role, and a user may satisfy multiple roles.
 
 For example, the role `WnCC Convener` may be satisfied by five people, and the role would be granted permission to create events for the body `WnCC`. At the same time, two of them may also be a `Mood Indigo Hospitality Co-ordinator`, which may grant permissions to the `MI-Hospi` body etc.
