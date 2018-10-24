@@ -36,7 +36,7 @@ First, read [What are PWAs](https://ionicframework.com/docs/developer-resources/
 ## Misc (Important!)
 Besides the above, it is very important that everyone follows certain guidelines
 * Always use proper naming conventions. If unsure, you may use improper names, but such code should not be committed
-* Write descriptive commit messages. Good commit messages are absolutely essential for developing a large project. Try to follow the [Gnome Commit Message Guidelines](https://wiki.gnome.org/Git/CommitMessages). Another note - commit messages should always be in the present tense
+* Write descriptive commit messages. Good commit messages are absolutely essential for developing a large project. Try to follow the [Gnome Commit Message Guidelines](https://wiki.gnome.org/Git/CommitMessages). Another note - commit messages should always be in *present imperative tense*
 * If there are repository specific guidelines, be sure to follow them strictly. Make sure you read the contributing section [here](https://github.com/wncc/IITBapp)
 * Never push to master, unless possibly you are the sole developer of a project. Always create branches for individual features and merge with master only after testing.
 * Follow coding style guidelines. For all languages, Google provides good style guides. Once you get used to writing clean code, it will become your second nature :)
