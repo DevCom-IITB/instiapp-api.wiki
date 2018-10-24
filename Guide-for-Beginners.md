@@ -1,5 +1,3 @@
-# Guide for beginners
-
 ## Version Control - Git
 It is absolutely essential (not only in this project) that you be familiar with some version control, such as Git or Mercurial. For all projects, we will be using Git, so it is recommended that you start with Git if you don't already know it. [This](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners) is a good guide to start. Also, do understand that [Git and GitHub are **not** the same!](https://stackoverflow.com/questions/13321556/difference-between-git-and-github). [This](https://try.github.io) might help if you are a complete beginner to Git.
 
