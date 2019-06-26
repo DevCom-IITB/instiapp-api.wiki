@@ -1,3 +1,10 @@
+# git repos 
+`https://github.com/wncc/IITBapp` cloned at `/home/ubuntu/instiapp`  \
+`https://github.com/go-xunk/iitb-app-deploy` cloned at `/var/www/instiapp`
+
+# virtualenv
+Located at `/home/ubuntu/instiapp/instienv`. Dependencies installed initially with `pip`.
+
 # uwsgi
 uwsgi is installed globally with nginx.
 
@@ -34,6 +41,7 @@ vacuum          = true
 ```
 
 # celery
+Celery is automatically installed in virtualenv. RabbitMQ to be installed beforehand with `apt` on Ubuntu or similar.
 
 ### `/etc/systemd/system/celery.service`
 ```ini
@@ -61,7 +69,6 @@ WantedBy=multi-user.target
 ```
 
 ### `/etc/conf.d/celery`
-Celery is automatically installed in virtualenv
 ```ini
 CELERYD_NODES="w1"
 
@@ -87,3 +94,30 @@ CELERYD_PID_FILE="/var/run/celery/%n.pid"
 CELERYD_LOG_FILE="/var/log/celery/%n%I.log"
 CELERYD_LOG_LEVEL="INFO"
 ```
+
+# PostgreSQL
+Installed locally with any username-password combination and one database set in `settings_prod.py`. Run migrations after setting database initially or restore from old dump.
+
+# Webhook
+### `/home/ubuntu/webhook/redeploy-iitb.sh`
+```bash
+cd /home/ubuntu/instiapp
+sudo bash << EOF
+source instienv/bin/activate
+git pull
+pip install -r requirements.txt
+python manage.py migrate --settings=backend.settings_prod
+python manage.py collectstatic --settings=backend.settings_prod --noinput
+touch uwsgi.ini
+service celery restart
+service nginx restart
+EOF
+```
+
+### `/home/ubuntu/webhook/angular-redeploy.sh`
+```bash
+cd /var/www/instiapp
+sudo git pull
+```
+
+# nginx
